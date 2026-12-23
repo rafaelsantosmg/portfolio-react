@@ -6,10 +6,12 @@ Site pessoal de Rafael Alonso, desenvolvedor Full Stack em São Paulo.
 
 - React
 - Vite
+- Node.js 26
 
 ## Como rodar
 
 ```bash
+nvm use
 npm install
 npm start
 ```
